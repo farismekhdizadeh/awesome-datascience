@@ -1,18 +1,24 @@
 name: Check Markdown links
 on:
   schedule:
-    - cron: "* */24 * * *"
+    - cron: "0 6 * * 1"
   push:
     branches: [ live ]
-    
+  pull_request:
+    branches: [ live ]
+    paths:
+      - '**.md'
+      - 'mlc_config.json'
+      - '.github/workflows/action.yml'
+
 jobs:
   markdown-link-check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@master
+      - uses: actions/checkout@v4
         with:
           fetch-depth: 1
-      - uses: gaurav-nelson/github-action-markdown-link-check@master
+      - uses: gaurav-nelson/github-action-markdown-link-check@v1
         with:
           use-quiet-mode: "yes"
           use-verbose-mode: "yes"

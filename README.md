@@ -41,6 +41,15 @@ This is a shortcut path to start studying **Data Science**. Just follow the step
     - [PyTorch Ecosystem](#pytorch-ecosystem)
     - [TensorFlow Ecosystem](#tensorflow-ecosystem)
     - [Keras Ecosystem](#keras-ecosystem)
+  - [Large Language Models & Generative AI](#large-language-models--generative-ai)
+    - [LLM Providers & APIs](#llm-providers--apis)
+    - [Open Models & Model Hubs](#open-models--model-hubs)
+    - [LLM Application Frameworks](#llm-application-frameworks)
+    - [Agent Frameworks](#agent-frameworks)
+    - [Vector Databases](#vector-databases)
+    - [Fine-tuning & Training](#fine-tuning--training)
+    - [Evaluation & Observability](#evaluation--observability)
+    - [Learning Resources](#learning-resources)
   - [Visualization Tools](#visualization-tools)
   - [Miscellaneous Tools](#miscellaneous-tools)
 - [Literature and Media](#literature-and-media)
@@ -414,6 +423,73 @@ These are some Machine Learning and Data Mining algorithms and models help you t
 * [qkeras](https://github.com/google/qkeras)
 * [keras-rl](https://github.com/keras-rl/keras-rl)
 * [Talos](https://github.com/autonomio/talos)
+
+### Large Language Models & Generative AI
+**[`^        back to top        ^`](#awesome-data-science)**
+
+The rise of Large Language Models (LLMs) and Generative AI has reshaped modern data science. This section collects the most widely used frameworks, models, and tools for building LLM-powered applications, retrieval-augmented generation (RAG) systems, and autonomous agents.
+
+#### LLM Providers & APIs
+
+* [Anthropic Claude](https://www.anthropic.com/) - Claude family of models (Opus, Sonnet, Haiku) with long-context and tool-use support.
+* [OpenAI API](https://platform.openai.com/) - GPT model family with a rich tool ecosystem.
+* [Google Gemini](https://ai.google.dev/) - Google's multimodal model family.
+* [Mistral AI](https://mistral.ai/) - Open-weight and hosted European LLMs.
+* [Cohere](https://cohere.com/) - Enterprise-grade LLMs with strong retrieval tooling.
+
+#### Open Models & Model Hubs
+
+* [Hugging Face](https://huggingface.co/) - The largest hub of open models, datasets, and spaces.
+* [Ollama](https://ollama.com/) - Run open LLMs locally with a single command.
+* [LM Studio](https://lmstudio.ai/) - Desktop app for local LLM experimentation.
+* [Meta Llama](https://llama.meta.com/) - Meta's family of open foundation models.
+* [Mistral Open Models](https://mistral.ai/models/) - Open-weight releases (Mistral, Mixtral).
+
+#### LLM Application Frameworks
+
+* [LangChain](https://www.langchain.com/) - Framework for building LLM-powered applications.
+* [LlamaIndex](https://www.llamaindex.ai/) - Data framework for LLM apps, strong at RAG.
+* [Haystack](https://haystack.deepset.ai/) - Production-ready RAG and search pipelines.
+* [DSPy](https://github.com/stanfordnlp/dspy) - Programming (not prompting) language models.
+* [Semantic Kernel](https://github.com/microsoft/semantic-kernel) - Microsoft's SDK for LLM orchestration.
+
+#### Agent Frameworks
+
+* [Claude Agent SDK](https://docs.claude.com/en/api/agent-sdk/overview) - Anthropic's SDK for building custom agents.
+* [AutoGen](https://github.com/microsoft/autogen) - Multi-agent conversation framework from Microsoft.
+* [CrewAI](https://www.crewai.com/) - Role-based multi-agent orchestration.
+* [LangGraph](https://www.langchain.com/langgraph) - Stateful, graph-based agent workflows.
+* [smolagents](https://github.com/huggingface/smolagents) - Hugging Face's minimal agent library.
+
+#### Vector Databases
+
+* [Pinecone](https://www.pinecone.io/) - Managed vector database for production RAG.
+* [Weaviate](https://weaviate.io/) - Open-source vector database with hybrid search.
+* [Chroma](https://www.trychroma.com/) - Embedded, developer-friendly vector store.
+* [Qdrant](https://qdrant.tech/) - High-performance open-source vector database.
+* [Milvus](https://milvus.io/) - Scalable vector database for enterprise workloads.
+* [pgvector](https://github.com/pgvector/pgvector) - Vector similarity search in PostgreSQL.
+
+#### Fine-tuning & Training
+
+* [Axolotl](https://github.com/OpenAccess-AI-Collective/axolotl) - Configurable LLM fine-tuning.
+* [Unsloth](https://github.com/unslothai/unsloth) - 2x faster, memory-efficient fine-tuning.
+* [PEFT](https://github.com/huggingface/peft) - Parameter-efficient fine-tuning (LoRA, QLoRA).
+* [TRL](https://github.com/huggingface/trl) - Transformer Reinforcement Learning (RLHF, DPO).
+
+#### Evaluation & Observability
+
+* [LangSmith](https://www.langchain.com/langsmith) - Tracing and evaluation for LLM apps.
+* [Langfuse](https://langfuse.com/) - Open-source LLM observability platform.
+* [Ragas](https://github.com/explodinggradients/ragas) - Evaluation framework for RAG systems.
+* [DeepEval](https://github.com/confident-ai/deepeval) - Unit testing for LLM outputs.
+
+#### Learning Resources
+
+* [Prompt Engineering Guide](https://www.promptingguide.ai/) - Comprehensive prompt engineering reference.
+* [Anthropic Prompt Engineering](https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview) - Claude-specific prompting best practices.
+* [Hugging Face NLP Course](https://huggingface.co/learn/nlp-course) - Free course on Transformers and LLMs.
+* [Full Stack LLM Bootcamp](https://fullstackdeeplearning.com/llm-bootcamp/) - Building LLM-powered applications end-to-end.
 
 #### Visualization Tools
 **[`^        back to top        ^`](#awesome-data-science)**
